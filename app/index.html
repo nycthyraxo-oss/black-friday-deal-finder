@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black Friday Deal Finder 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div>
+        <p class="eyebrow">Deal Finder</p>
+        <h1>Black Friday Deal Finder 2026</h1>
+        <p class="tagline">Real deals, checked by hand — 28 Nov 2026</p>
+      </div>
+      <p class="dateline">28 Nov 2026</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="stats" aria-label="Deal summary">
+      <div id="totals"></div>
+    </section>
+
+    <section class="toolbar" aria-label="Search and filters">
+      <div class="find">
+        <label for="q">Search</label>
+        <input id="q" type="search" autocomplete="off" placeholder="Search name, brand, category…">
+      </div>
+
+      <div class="chips" id="cats" role="list" aria-label="Category"></div>
+
+      <div class="row">
+        <div class="ctl">
+          <label for="store">Store</label>
+          <select id="store">
+            <option value="All">All</option>
+            <option value="Walmart">Walmart</option>
+            <option value="Target">Target</option>
+            <option value="Best Buy">Best Buy</option>
+            <option value="Amazon">Amazon</option>
+            <option value="Newegg">Newegg</option>
+          </select>
+        </div>
+
+        <div class="ctl">
+          <span id="min-cap">Min discount</span>
+          <div class="seg" id="min" role="group" aria-labelledby="min-cap">
+            <button type="button" data-min="0">Any</button>
+            <button type="button" data-min="25">25%+</button>
+            <button type="button" data-min="40">40%+</button>
+            <button type="button" data-min="50">50%+</button>
+          </div>
+        </div>
+
+        <div class="ctl">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="pct">Biggest % off</option>
+            <option value="saved">Biggest $ saved</option>
+            <option value="price">Lowest price</option>
+            <option value="price-high">Highest price</option>
+          </select>
+        </div>
+
+        <button class="reset" id="reset" type="button">Reset</button>
+      </div>
+
+      <p class="countline" aria-live="polite"><span id="count">Showing 59 of 59 deals</span></p>
+    </section>
+
+    <section class="deals" id="grid" aria-label="Results"></section>
+  </main>
+
+  <footer class="page-foot">
+    <p>Built offline · 59 deals, checked 28 Nov 2026 · Prices in USD</p>
+    <p class="fine">Sources: walmart.com · target.com · bestbuy.com · newegg.com product pages · Slickdeals posts for Amazon (Amazon product links verified)</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="views.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
